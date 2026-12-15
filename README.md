@@ -6,6 +6,10 @@
 
 Minimalist macOS menu bar utility and MCP server that keeps your Mac awake for remote sessions while protecting battery and thermal health.
 
+<p align="center">
+  <img src="assets/ui.png" alt="Stay Awake menu bar UI" width="380" />
+</p>
+
 ---
 
 ## Why Stay Awake?
@@ -76,7 +80,8 @@ stay-awake/
 │   └── Sources/            # Swift 6 + SwiftUI + IOKit
 ├── assets/
 │   ├── cover.png           # GitHub cover
-│   └── logo.png            # App logo
+│   ├── logo.png            # App logo
+│   └── ui.png              # UI screenshot
 ├── mcp/
 │   └── src/index.mjs       # Zero-dependency MCP stdio server
 └── scripts/
