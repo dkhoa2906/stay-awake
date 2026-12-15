@@ -3,3 +3,4 @@ build/
 .stay-awake/
 node_modules/
 *.log
+dist/

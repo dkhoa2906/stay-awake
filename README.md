@@ -17,10 +17,24 @@ Minimalist macOS menu bar utility and MCP server that keeps your Mac awake for r
 
 ---
 
-## Quick Start
+## Download
+
+1. Grab `StayAwake-vX.Y.Z.zip` from the [latest release](https://github.com/dkhoa2906/stay-awake/releases/latest), unzip, and drag **Stay Awake.app** into `/Applications`.
+2. The app is ad-hoc signed (not notarized), so on first launch right-click → **Open**, or run:
+   ```bash
+   xattr -cr "/Applications/Stay Awake.app"
+   ```
+3. Optional, for Claude Code: download `stay-awake-mcp.mjs` from the same release and register it:
+   ```bash
+   claude mcp add -s user stay-awake -- node /path/to/stay-awake-mcp.mjs
+   ```
+
+> Requirements: macOS 14+, Node.js 18+ (MCP only).
+
+## Build from Source
 
 ```bash
-git clone https://github.com/<your-username>/stay-awake.git
+git clone https://github.com/dkhoa2906/stay-awake.git
 cd stay-awake
 ./scripts/build-app.sh
 ./scripts/install.sh
@@ -28,6 +42,8 @@ open -a "Stay Awake"
 ```
 
 > Requirements: macOS 14+, Swift 6 (Xcode Command Line Tools), Node.js 18+.
+
+To produce the release artifacts yourself: `./scripts/package-release.sh` (outputs to `dist/`).
 
 ---
 
@@ -67,6 +83,7 @@ stay-awake/
     ├── build-app.sh
     ├── generate-icon.swift
     ├── install.sh
+    ├── package-release.sh
     └── test-e2e.mjs
 ```
 
